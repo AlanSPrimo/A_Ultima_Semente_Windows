@@ -1,0 +1,14 @@
+﻿A Última Semente
+
+Como abrir: extraia o zip inteiro, entre na pasta e abra SementeBasico.exe.
+
+Controles
+  Andar: setas ou A / D
+  Correr: Shift
+  Pular: Espaço (segure para ir mais alto)
+  Escada: W / S ou setas
+  Entrar na casa: W ou seta para cima
+  Pausa: Esc ou P
+  Som: N
+
+Pegue todas as sementes douradas para abrir a casa.
